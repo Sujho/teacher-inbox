@@ -1,0 +1,1630 @@
+[
+  {
+    "ref": "C01",
+    "title": "Hello",
+    "subject": "General",
+    "date": "9 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Hii"
+          }
+        ],
+        "received": [
+          {
+            "text": "Hi! What do you want to prepare today? A worksheet, a test, notes or a lesson plan?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C02",
+    "title": "Practice worksheet",
+    "subject": "Maths",
+    "grade": 7,
+    "date": "9 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "[Forwarded message] Need a class 7 maths worksheet. Basic questions for practice."
+          }
+        ],
+        "received": [
+          {
+            "text": "Sure, I can put together basic maths practice for Class 7."
+          },
+          {
+            "text": "Do you want a mix of topics or something specific like integers or fractions?"
+          },
+          {
+            "event": "Form offered",
+            "text": "Choose the topic, number of questions and difficulty here."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C03",
+    "title": "Tenses",
+    "subject": "English",
+    "grade": 10,
+    "date": "8 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Can you give a pdf for the same?"
+          }
+        ],
+        "received": [
+          {
+            "text": "Yes, I can make a PDF of the lecture on tenses. Please open this short form so I can get the format right."
+          },
+          {
+            "event": "Form offered",
+            "text": "Make a classroom PDF for the Class 10 lecture on tenses."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C04",
+    "title": "Translate into English",
+    "subject": "Translation",
+    "date": "6 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Ye kaise ho sakta hai, maine sakht mana kiya tha, classes chal rhi hain phir bhi chala gaya. Translate in english"
+          }
+        ],
+        "received": [
+          {
+            "text": "How can this happen? I had strictly forbidden it. Classes are going on and he still left."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Do chapters chhoot jayenge"
+          }
+        ],
+        "received": [
+          {
+            "text": "Translation — Two chapters will be missed."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Translet in english"
+          }
+        ],
+        "received": [
+          {
+            "text": "Sorry, something went wrong while I was preparing that. Please try again in a little while."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Nahi to iske liye aap log hi zimmedar honge. Translate in English"
+          }
+        ],
+        "received": [
+          {
+            "text": "Otherwise, you people will be responsible for it."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C05",
+    "title": "Reflection and refraction",
+    "subject": "Science",
+    "grade": 10,
+    "date": "5 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Make a class 10 CBSE science question paper on Light — Reflection and Refraction\n25 marks, 1 hour\nSection A\nQ1–4 MCQ\nQ5 and 6 assertion and reasoning\nQ7 and 8 two marks each\nQ9 and 10 three marks each\nQ11 case study 4 marks\nQ12 five marks"
+          }
+        ],
+        "received": [
+          {
+            "text": "I’ll prepare a Class 10 CBSE-level science paper on reflection and refraction."
+          },
+          {
+            "text": "Please confirm one detail so I can prepare it in the right format."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C06",
+    "title": "Salts",
+    "subject": "Science",
+    "grade": 10,
+    "date": "5 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Give class 10 PYQs on salts"
+          }
+        ],
+        "received": [
+          {
+            "text": "Here are some PYQ-style questions and answers from Acids, Bases and Salts.\n\n1. What is a salt? Give an example.\nAn ionic compound formed when a metal or ammonium ion replaces the replaceable hydrogen of an acid. Example — sodium chloride (NaCl).\n\n2. Which salt forms when hydrochloric acid reacts with sodium hydroxide?\nSodium chloride. HCl + NaOH → NaCl + H₂O. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Give PYQs on salts, mention which year each was asked"
+          }
+        ],
+        "received": [
+          {
+            "text": "Here are PYQ-style questions with years and sources. The year can vary with the CBSE region or set. Treat these as commonly reported board and sample paper questions.\n\n2024 — Sodium chloride is a neutral salt. Which acid and base form it?\nHydrochloric acid and sodium hydroxide.\n\n2024 — Why do sodium chloride and washing soda belong to the same family?\nBoth are sodium salts, NaCl and Na₂CO₃·10H₂O.\n\n2023 — Give the formula for washing soda. How do you make it from baking soda?\nNa₂CO₃·10H₂O. Heat sodium bicarbonate to make sodium carbonate, then recrystallise. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "MAKE QUIZ ON SALTS CLASS 10"
+          }
+        ],
+        "received": [
+          {
+            "text": "I’ll make a quiz on salts from Chapter 2."
+          },
+          {
+            "event": "Form offered",
+            "text": "Set the length, marks and whether you want an answer key."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Test · Mixed\nClass 10 Science quiz on salts from Chapter 2, Acids, Bases and Salts"
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Salts · Mixed difficulty quiz"
+          },
+          {
+            "archived": true,
+            "title": "Answer key and marking guide"
+          },
+          {
+            "text": "Your Class 10 quiz on salts is ready with its own answer key."
+          },
+          {
+            "text": "Sources — Science, Chapter 2, pages 19, 17, 15, 14, 13 and 16."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C07",
+    "title": "An undertaking",
+    "subject": "School admin",
+    "date": "4 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "archived": true,
+            "title": "Uploaded document · Admission undertaking"
+          }
+        ],
+        "received": [
+          {
+            "text": "This is a signed undertaking about payment of fees for admission."
+          },
+          {
+            "text": "It states that no donation, capitation fee or other payment was made or promised for the admission. [Personal details removed]"
+          },
+          {
+            "text": "Any issue should be reported to [email removed]."
+          },
+          {
+            "text": "Would you like me to type it out in a clean, editable format?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C08",
+    "title": "Teaching aids",
+    "subject": "History",
+    "grade": 12,
+    "date": "4 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Hi"
+          }
+        ],
+        "received": [
+          {
+            "text": "Welcome to Sujho! Tell us about yourself. This form works best on your phone or the web."
+          },
+          {
+            "text": "Hi! What can I help you with for your Grade 12 history class?"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Teaching aids for Mahatma Gandhi and the nationalist movement"
+          }
+        ],
+        "received": [
+          {
+            "text": "Here are some ideas for Grade 12.\n\n1. Draw a timeline starting with Gandhi’s return in 1915, Champaran in 1917 and Kheda […].\n2. Mark Champaran, Kheda, Ahmedabad and Dandi on a map.\n3. Show portraits of Gandhi, Kasturba, Nehru and Patel.\n4. Use extracts from Gandhi’s speeches, Young India and Harijan. […]"
+          },
+          {
+            "text": "7. Have students act out the roles of Gandhi, British officials, peasants in Champaran and women who took part. […]\n10. Make a newspaper front page covering the Salt March. […]\n13. Make discussion cards. Why choose salt as a symbol? […]\n15. Give the class a photograph, speech or cartoon to analyse."
+          },
+          {
+            "text": "Try combining visuals with a primary source and a student activity."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Teaching aids for Vijayanagara Empire"
+          }
+        ],
+        "received": [
+          {
+            "text": "For the Vijayanagara Empire, try these with Grade 12.\n\n1. Mark Hampi, the Tungabhadra and the Krishna–Tungabhadra doab on a map of southern India.\n2. Draw a timeline starting in 1336 with Harihara and Bukka. […]\n3. Use images of Virupaksha Temple, Vittala Temple and Lotus Mahal.\n4. Model Hampi’s sacred and royal centres, markets and water tanks.\n5. Use extracts from travellers such as Domingo Paes and Fernao Nuniz. […]"
+          },
+          {
+            "text": "10. Ask students to play Krishnadevaraya, a traveller, a priest and a merchant. […]\n14. Make cards showing coins, inscriptions, sculptures and water systems.\n15. Chart the causes, participants and impact of the Battle of Talikota."
+          },
+          {
+            "text": "I’d combine a map, pictures of monuments, travellers’ accounts and a source worksheet."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C09",
+    "title": "Five assignments",
+    "subject": "Maths",
+    "grade": 10,
+    "date": "2 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Give a tough assignment on areas related to circles"
+          }
+        ],
+        "received": [
+          {
+            "text": "Here’s a hard Class 10 assignment on areas related to circles."
+          },
+          {
+            "text": "1. A circular park of radius 35 m has a path 3.5 m wide running just inside the boundary. Find the area of the path.\n\n2. Two circles with radii 14 cm and 7 cm touch externally. Find the shaded area inside a 28 cm × 14 cm rectangle containing both circles side by side.\n\n3. A sector of a circle of radius 21 cm has an angle of 120°. Calculate its area, arc length and perimeter. […]\n\n15. A circle is inscribed in a 28 cm square. Fit four equal circles in the corners, each touching the big circle and two sides of the square. Find their radius and combined area."
+          },
+          {
+            "text": "I can also make a printable homework PDF with an answer key."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Tough assignments on\n1. Areas related to circles\n2. Statistics\n3. Probability\n4. Applications of trigonometry\n5. Surface area and volume\nSeparate pdf"
+          }
+        ],
+        "received": [
+          {
+            "text": "I’ll prepare a separate hard Class 10 maths assignment for each of the five chapters."
+          },
+          {
+            "event": "Form offered",
+            "text": "Create five separate homework PDFs."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Homework · Hard\nSeparate hard Class 10 assignments on areas related to circles, statistics, probability, applications of trigonometry, surface area and volume\nDetails · 20 questions and separate PDF for answers"
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Areas related to circles"
+          },
+          {
+            "archived": true,
+            "title": "Statistics"
+          },
+          {
+            "archived": true,
+            "title": "Probability"
+          },
+          {
+            "archived": true,
+            "title": "Applications of trigonometry"
+          },
+          {
+            "archived": true,
+            "title": "Surface area and volume"
+          },
+          {
+            "archived": true,
+            "title": "Answers for all five chapters"
+          },
+          {
+            "text": "Done. Five separate hard maths assignment PDFs and a separate answer key for all five."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C10",
+    "title": "अपठित गद्यांश",
+    "subject": "Hindi",
+    "grade": 8,
+    "date": "2 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "राइटिंग स्किल में आठ मार्क्स का पैराग्राफ क्लास 8 के लिए क्वेश्चन आंसर भेज दो"
+          }
+        ],
+        "received": [
+          {
+            "text": "कक्षा 8 के लिए 8 अंकों का Paragraph Writing प्रश्न और उत्तर"
+          },
+          {
+            "text": "Write 100–120 words on the importance of education.\n\nEducation plays a big part in our lives. It gives us knowledge and helps us become good citizens. We learn discipline, manners and how to tell right from wrong. […]"
+          },
+          {
+            "text": "Content 3 marks, grammar and language 2, organisation 2, neatness and word limit 1."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "हिंदी में भेजो, अपठित गद्यांश। आठ क्वेश्चन होने चाहिए ओनली क्वेश्चन, क्लास 8 के हिसाब से"
+          }
+        ],
+        "received": [
+          {
+            "text": "अपठित गद्यांश — कक्षा 8\n\nगद्यांश पढ़कर नीचे दिए गए प्रश्नों के उत्तर दीजिए।\nसमय मनुष्य की सबसे कीमती संपत्ति है। […]"
+          },
+          {
+            "text": "8 प्रश्न\n1. जीवन की सबसे कीमती संपत्ति क्या है?\n2. विद्यार्थियों के लिए समय क्यों महत्वपूर्ण है?\n3. किन कामों के लिए समय बाँटना चाहिए? […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "थोड़ा अच्छा सा भेजो जिसमें मैक्स फॉर्म में हो क्वेश्चन आंसर मैक्स फॉर्म में"
+          }
+        ],
+        "received": [
+          {
+            "text": "स्वच्छता जीवन का महत्वपूर्ण हिस्सा है। साफ़ वातावरण में हमारा शरीर स्वस्थ रहता है और मन खुश रहता है। गंदगी से बीमारियाँ फैलती हैं। घर और स्कूल साफ़ रखें। […]"
+          },
+          {
+            "text": "1. स्वच्छता का हमारे जीवन में क्या स्थान है?\n2. स्वच्छ वातावरण में रहने से क्या लाभ है? […]"
+          },
+          {
+            "text": "उत्तर\n1. स्वच्छता जीवन का महत्वपूर्ण हिस्सा है।\n2. शरीर स्वस्थ रहता है और मन खुश रहता है। […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "MCQ form me bhej do"
+          }
+        ],
+        "received": [
+          {
+            "text": "अपठित गद्यांश — MCQ\nस्वच्छता जीवन का महत्वपूर्ण हिस्सा है। साफ़ वातावरण में शरीर स्वस्थ रहता है और मन खुश रहता है। […]"
+          },
+          {
+            "text": "1. स्वच्छता हमारे जीवन का कैसा हिस्सा है?\nA. अनावश्यक   B. महत्वपूर्ण   C. कठिन   D. छोटा\n\n2. स्वच्छ वातावरण में शरीर कैसा रहता है?\nA. बीमार   B. कमजोर   C. स्वस्थ   D. आलसी […]"
+          },
+          {
+            "text": "उत्तर — 1 B, 2 C, 3 B, 4 C, 5 C, 6 A, 7 B, 8 B"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Ek aur bhejo MCQ form me midium hona chahiye"
+          }
+        ],
+        "received": [
+          {
+            "text": "अपठित गद्यांश — MCQ · Medium\nपुस्तकें हमारी सच्ची मित्र हैं। वे हमें ज्ञान, अनुभव और सही दिशा देती हैं। अच्छी पुस्तकें हमारे विचारों को ऊँचा बनाती हैं। […]"
+          },
+          {
+            "text": "1. पुस्तकों को मनुष्य की क्या कहा गया है?\nA. सच्ची मित्र   B. कठिन परीक्षा   C. बेकार वस्तु   D. केवल मनोरंजन\n\n2. पुस्तकों से हमें क्या मिलता है?\nA. केवल धन   B. ज्ञान, अनुभव और सही दिशा   C. केवल खेल   D. आलस्य […]"
+          },
+          {
+            "text": "उत्तर — 1 A, 2 B, 3 C, 4 B, 5 A, 6 A, 7 B, 8 B"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C11",
+    "title": "Getting started",
+    "subject": "English",
+    "grade": 11,
+    "date": "1 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Hi Sujho"
+          }
+        ],
+        "received": [
+          {
+            "text": "Welcome to Sujho! Tell us about yourself. This form works best on your phone or the web."
+          },
+          {
+            "text": "Hi! How can I help with Class 11 English?"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "What all can you do?"
+          }
+        ],
+        "received": [
+          {
+            "text": "I can help you plan and improve your Class 11 English lessons."
+          },
+          {
+            "text": "Lesson support — explain a concept, suggest activities, write discussion questions and board notes. […]"
+          },
+          {
+            "text": "Assessment — questions, rubrics, feedback and help with grading."
+          },
+          {
+            "text": "Student practice — worksheets, reading comprehension, grammar exercises and writing prompts."
+          },
+          {
+            "text": "Teaching materials — use a short form to generate notes, lesson plans, homework or tests. […]"
+          },
+          {
+            "text": "What are you teaching? You could ask for questions on Act 1 of Macbeth. […]"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C12",
+    "title": "Similar questions",
+    "subject": "Maths",
+    "date": "1 June",
+    "turns": [
+      {
+        "sent": [
+          {
+            "archived": true,
+            "title": "Uploaded question 1"
+          },
+          {
+            "text": "Create a new"
+          }
+        ],
+        "received": [
+          {
+            "text": "Here’s a similar question.\n\nTwo equal sides of an isosceles triangle measure 17 cm each. Its perimeter is 50 cm. Find its area.\n\nCheck — base 16 cm, height 15 cm, area 120 cm²."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "archived": true,
+            "title": "Uploaded question 2"
+          },
+          {
+            "text": "Make new"
+          }
+        ],
+        "received": [
+          {
+            "text": "Here’s a similar question.\n\nA cube has volume x³ + 9x²y + 27xy² + 27y³ cubic units. What is its side length?\n\nCheck — x + 3y units."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "archived": true,
+            "title": "Uploaded question 3"
+          },
+          {
+            "text": "Create a new"
+          }
+        ],
+        "received": [
+          {
+            "text": "Here’s a similar question.\n\nGiven a + b + c = 6 and ab + bc + ca = 11, prove that a³ + b³ + c³ − 3abc = 18.\n\nHint — use a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C13",
+    "title": "Handmade notes",
+    "subject": "Chemistry",
+    "grade": 12,
+    "date": "31 May",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Hello Sujho"
+          }
+        ],
+        "received": [
+          {
+            "text": "Hello ma’am! How can I help?"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Prepare handmade notes on solutions chapter class 12 chemistry"
+          }
+        ],
+        "received": [
+          {
+            "text": "I’ll make handmade-style notes for Class 12 Chemistry, Chapter 1, Solutions."
+          },
+          {
+            "event": "Form offered",
+            "text": "Make printable notes with formulae, key points, worked numericals and practice questions."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Notes\nHandmade-style notes for Class 12 Chemistry Chapter 1, Solutions"
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Solutions · Printable notes"
+          },
+          {
+            "archived": true,
+            "title": "Solutions · Answers to practice questions"
+          },
+          {
+            "text": "Done, ma’am. Your handmade-style notes for Solutions are ready. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Thank you"
+          }
+        ],
+        "received": [
+          {
+            "text": "You’re welcome, ma’am!"
+          },
+          {
+            "text": "You can share your location if you’d like us to connect you with students nearby."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "😃"
+          }
+        ],
+        "received": [
+          {
+            "text": "😃 Glad to help!"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Also make notes for electrochemistry"
+          }
+        ],
+        "received": [
+          {
+            "text": "I’ll prepare handmade-style notes on Class 12 Chemistry Chapter 2, Electrochemistry."
+          },
+          {
+            "event": "Form offered",
+            "text": "Generate printable notes with formulae, diagrams, solved numericals and practice questions."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "[Location shared]"
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’ll use this to find people near you."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Notes\nHandmade-style notes for Class 12 Chemistry Chapter 2, Electrochemistry"
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Electrochemistry · Printable notes"
+          },
+          {
+            "archived": true,
+            "title": "Electrochemistry · Answers to practice questions"
+          },
+          {
+            "text": "Your handmade-style Electrochemistry notes are ready. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Thnku sujho"
+          }
+        ],
+        "received": [
+          {
+            "text": "You’re very welcome!"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Pls tell me its benefit"
+          }
+        ],
+        "received": [
+          {
+            "text": "Here’s how handmade-style Electrochemistry notes help."
+          },
+          {
+            "text": "Students can understand concepts step by step instead of relying on memory. A formula sheet helps […]"
+          },
+          {
+            "text": "Ask the class to copy the notes by hand using different colours for headings and formulas. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Benefits of location"
+          }
+        ],
+        "received": [
+          {
+            "text": "Do you mean the benefits of location in a particular topic, ma’am?"
+          },
+          {
+            "text": "For example, where to put a school lab or a chemical plant? […]"
+          },
+          {
+            "text": "Tell me the context and I can explain."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "You can share your location if you’d like us to connect you with students nearby.\n\nTell me about this"
+          }
+        ],
+        "received": [
+          {
+            "text": "Sharing your location can help show your profile or services to students near you. […]"
+          },
+          {
+            "text": "You might get more local enquiries, find home tuition work and spend less time travelling. […]"
+          },
+          {
+            "text": "It’s optional. If you prefer to keep it private you can skip it. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Ok 👍"
+          }
+        ],
+        "received": [
+          {
+            "text": "Okay, ma’am!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C14",
+    "title": "Journal entries",
+    "subject": "Accountancy",
+    "grade": 12,
+    "date": "30 May",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Make class 12 dissolution paper 20 journal entry marks 20"
+          }
+        ],
+        "received": [
+          {
+            "text": "I’ll prepare a 20-mark Class 12 Accountancy paper on dissolution of a partnership firm, with just journal entries."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Homework · Medium\nClass 12 Accountancy test paper on dissolution of a partnership firm. Only journal entries, 20 marks."
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Question paper"
+          },
+          {
+            "archived": true,
+            "title": "Solutions and marking guide"
+          },
+          {
+            "text": "Your 20-mark paper on dissolution journal entries is ready with a separate solutions and marking guide."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C15",
+    "title": "Motion",
+    "subject": "Physics",
+    "grade": 9,
+    "date": "29 May",
+    "turns": [
+      {
+        "sent": [
+          {
+            "archived": true,
+            "title": "Upload 1"
+          }
+        ],
+        "received": [
+          {
+            "text": "Class 9 Physics · Motion\n12 marks · 25 minutes\nAttempt all questions. Write neatly, show your working and include units.\n\nQ1. One mark each\n1. Which is the SI unit of speed?\nA. m   B. m/s   C. m/s²   D. km\n2. What does the slope of a distance–time graph give?\nA. Acceleration   B. Force   C. Speed   D. Displacement\n\nQ2. Assertion and reason · 2 marks\nA body can have zero displacement after one lap of a circular path because displacement is the shortest distance between the initial and final positions. Choose whether both statements are true and whether the reason explains the assertion. […]\n\nQ3. Give two differences between speed and velocity. (2)\n\nQ4. A car travels 60 km in 2 hours, then 40 km in 1 hour. Find the average speed over the whole journey. (3)\n\nQ5. Draw a distance–time graph for uniform speed. Label the axes and explain the slope. (3)"
+          },
+          {
+            "text": "Answer key\nQ1. B, C. One mark each.\nQ2. A. Both statements are true and the reason explains the assertion.\nQ3. Any two — distance vs displacement per unit time, scalar vs vector, magnitude alone vs magnitude and direction.\nQ4. 100 km in 3 h. Average speed = 100/3 = 33.33 km/h.\nQ5. One mark each for the graph, axes and identifying the slope as speed."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "archived": true,
+            "title": "Upload 2"
+          }
+        ],
+        "received": [
+          {
+            "text": "Class 9 Physics · Motion\n12 marks · 25 minutes\n[…]\nQ1. One mark each\n1. Which of these is a vector?\nA. Distance   B. Speed   C. Displacement   D. Time\n2. What does the area under a velocity–time graph give?\nA. Acceleration   B. Distance/displacement   C. Speed […]"
+          },
+          {
+            "text": "Answer key\nQ1. C. Displacement, B. Distance/displacement. One mark each. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Thanks 😊"
+          }
+        ],
+        "received": [
+          {
+            "text": "You’re welcome!"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "archived": true,
+            "title": "Upload 3"
+          }
+        ],
+        "received": [
+          {
+            "text": "Class 9 Physics · Motion\n12 marks · 25 minutes\n[…]\nQ1. One mark each\n1. A body travels different distances in equal intervals of time. What type of motion is this?\nA. Uniform   B. Non-uniform   C. Circular   D. Rest\n2. Which quantity can be zero even when the distance travelled is non-zero? […]"
+          },
+          {
+            "text": "Answer key\nQ1. B. Non-uniform motion, C. Displacement. One mark each. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Thanks 😊 love u"
+          }
+        ],
+        "received": [
+          {
+            "text": "You’re welcome! Always happy to help 😊"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C16",
+    "title": "Chapter one",
+    "subject": "Chemistry",
+    "grade": 11,
+    "date": "29 May",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Hi"
+          }
+        ],
+        "received": [
+          {
+            "text": "Hi sir! What shall we work on next? A test paper, notes, lesson plan, questions or grading?"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Prepare class 11 chemistry test paper\nChapter 1 Some Basic Concepts of Chemistry\nDifficulty level"
+          }
+        ],
+        "received": [
+          {
+            "text": "I’ll prepare a Class 11 test on Some Basic Concepts of Chemistry."
+          },
+          {
+            "event": "Form offered",
+            "text": "Please confirm marks, duration and difficulty in the form."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Test · Hard\nClass 11 Chemistry Chapter 1, Some Basic Concepts of Chemistry\nDetails · Two MCQs, two short answers, the rest long answers. Total 20 marks."
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Some Basic Concepts of Chemistry · 20 marks"
+          },
+          {
+            "archived": true,
+            "title": "Answer key and marking scheme"
+          },
+          {
+            "text": "Your hard Class 11 chemistry test on Chapter 1 is ready. […]"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C17",
+    "title": "Mendelian diseases",
+    "subject": "Biology",
+    "grade": 12,
+    "date": "28 May",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Make revision notes on Mendelian diseases"
+          }
+        ],
+        "received": [
+          {
+            "text": "Sure, I’ll set up Class 12 Biology revision notes on Mendelian diseases."
+          },
+          {
+            "event": "Form offered",
+            "text": "Confirm length, format and any particular diseases to cover."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Notes\nClass 12 Biology revision notes on Mendelian diseases with definitions, inheritance patterns, examples, clues in pedigrees and a quick recap\nDetails · Yes"
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Mendelian diseases · Revision notes"
+          },
+          {
+            "text": "Use this PDF for a quick refresher before a lesson or assessment."
+          },
+          {
+            "text": "I’ve prepared your Class 12 Biology revision notes on Mendelian diseases."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C18",
+    "title": "Hi",
+    "subject": "English",
+    "grade": "9 / 10",
+    "date": "28 May",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Hi"
+          }
+        ],
+        "received": [
+          {
+            "text": "Welcome to Sujho! Tell us about yourself. This form works best on your phone or the web."
+          },
+          {
+            "text": "Hi! What would you like help with in Grade 9 or 10 English?"
+          },
+          {
+            "text": "You can share your location if you’d like us to connect you with students nearby."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C19",
+    "title": "Cash flow statement",
+    "subject": "Accountancy",
+    "grade": 12,
+    "date": "28 May",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Hi"
+          }
+        ],
+        "received": [
+          {
+            "text": "Welcome to Sujho! Tell us about yourself. This form works best on your phone or the web."
+          },
+          {
+            "text": "Hello! How can I help with Grade 12 Accountancy today?"
+          },
+          {
+            "text": "You can share your location if you’d like us to connect you with students nearby."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "[Location shared]"
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’ll use that to find people near you. What can I help you with?"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Send notes"
+          }
+        ],
+        "received": [
+          {
+            "text": "Sure, I can make notes for you."
+          },
+          {
+            "text": "Which chapter or topic? Do you have a format in mind?"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Homework · Hard\nMake Grade 12 Accountancy notes"
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "text": "Which chapter should I use for the hard homework notes? For example, partnership […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Cash flow statement"
+          }
+        ],
+        "received": [
+          {
+            "text": "I’ll set up hard Class 12 Accountancy homework on cash flow statements."
+          },
+          {
+            "event": "Form offered",
+            "text": "Confirm details such as question count, total marks and due date."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Homework · Hard\nClass 12 Accountancy homework on cash flow statements at hard difficulty"
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Cash flow statement · Homework"
+          },
+          {
+            "archived": true,
+            "title": "Answer key and marking guide"
+          },
+          {
+            "text": "Your hard cash flow statement homework is ready with a separate answer and marking guide."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C20",
+    "title": "Two sets",
+    "subject": "Hindi",
+    "grade": 5,
+    "date": "28 May",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "I teach Hindi in class 5. Please make a grammar paper using the topics in this paper."
+          }
+        ],
+        "received": [
+          {
+            "text": "Please attach the question paper or paste the list of topics."
+          },
+          {
+            "text": "Once I have that, I can make a similar Class 5 Hindi grammar paper."
+          },
+          {
+            "event": "Form offered",
+            "text": "Set class, marks, duration and difficulty for the question paper."
+          },
+          {
+            "text": "You can share your location if you’d like us to connect you with students nearby."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "archived": true,
+            "title": "Uploaded question paper"
+          }
+        ],
+        "received": [
+          {
+            "text": "I’ve read it. The topics include भाषा के रूप, स्वर और व्यंजन की संख्या, संयुक्ताक्षर […]."
+          },
+          {
+            "text": "Please use the form so I can set the marks and duration. […]"
+          },
+          {
+            "event": "Form offered",
+            "text": "Generate the Class 5 Hindi paper from your upload."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Yes these are the topics I need"
+          }
+        ],
+        "received": [
+          {
+            "text": "Great. I’ll follow the uploaded paper, including भाषा, वर्ण […]"
+          },
+          {
+            "text": "Please fill in the form to generate it with the right marks. […]"
+          },
+          {
+            "event": "Form offered",
+            "text": "Make a Class 5 Hindi grammar paper on these topics."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Test · Medium\nClass 5 Hindi grammar paper based on the upload. Two sets, 20 marks.\nभाषा के रूप, स्वर और व्यंजन, संयुक्ताक्षर, द्वित्व व्यंजन, वर्ण-विच्छेद, संज्ञा, भाववाचक संज्ञा, वचन, लिंग, सर्वनाम, पत्र और अनुच्छेद लेखन\nDetails · Yes"
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Hindi grammar · Sets 1 and 2, 20 marks each"
+          },
+          {
+            "archived": true,
+            "title": "Answer key and marking guide"
+          },
+          {
+            "text": "Both sets of your Class 5 Hindi grammar test are ready with a separate key. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Make it a little harder and more creative"
+          }
+        ],
+        "received": [
+          {
+            "text": "Done, I’ll make it a bit harder and more creative, keeping the same topics. […]"
+          },
+          {
+            "text": "Please open the test form again to generate the revised paper."
+          },
+          {
+            "event": "Form offered",
+            "text": "Revise the Class 5 Hindi paper for more challenge and creativity."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Test · Hard\nMake the Class 5 Hindi grammar paper slightly harder and more creative. Keep 20 marks, both sets and the same topics.\nभाषा के रूप, स्वर और व्यंजन, संयुक्ताक्षर, द्वित्व व्यंजन, वर्ण-विच्छेद, संज्ञा, भाववाचक संज्ञा, वचन, लिंग, सर्वनाम, पत्र और अनुच्छेद लेखन"
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Revised Hindi grammar paper"
+          },
+          {
+            "archived": true,
+            "title": "Revised answer key and marking guide"
+          },
+          {
+            "text": "I’ve prepared a harder and more creative Class 5 Hindi grammar test with two sets and a separate marking guide."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C21",
+    "title": "Delhi and the islands",
+    "subject": "Social Science",
+    "date": "27 May",
+    "turns": [
+      {
+        "sent": [
+          {
+            "archived": true,
+            "title": "Project upload 1"
+          },
+          {
+            "archived": true,
+            "title": "Project upload 2"
+          }
+        ],
+        "received": [
+          {
+            "text": "Yes, I can help with this interdisciplinary Social Science project comparing Delhi, the Andaman and Nicobar Islands and Lakshadweep."
+          },
+          {
+            "text": "Prepare separate sections for history, geography, political science and economics. Here’s an 80–100 word answer for the history part I can see."
+          },
+          {
+            "text": "Delhi has been a centre of power since Indraprastha, through the Sultanate, Mughal and British periods and into modern India. The Andaman and Nicobar Islands have a rich tribal heritage and are known for the Cellular Jail, where freedom fighters were imprisoned. […]"
+          },
+          {
+            "text": "Try a three-column timeline showing then and now. If you send the next page, I can also help with geography, political science and economics."
+          },
+          {
+            "text": "Here are the remaining sections. Use a fresh page for each one. […]"
+          },
+          {
+            "text": "Geography — Compare the landscape of Delhi and the islands. […] Mark all three on an outline map of India."
+          },
+          {
+            "text": "Political science — These are all Union Territories. Delhi has an elected legislature and Chief Minister, with some powers held by the Lieutenant Governor and central government. The two island territories have no elected legislatures. […]"
+          },
+          {
+            "text": "Economics — Tourism brings income to all three regions. […] Try a tourist guide infographic with three columns. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Can you share visual ideas for all parts please?"
+          }
+        ],
+        "received": [
+          {
+            "text": "History — Divide the page into three columns and show each place then and now. For Delhi, start with Indraprastha and Mughal monuments. […]"
+          },
+          {
+            "text": "Geography — Draw India, mark the three regions and compare their natural features. […]"
+          },
+          {
+            "text": "Political science — Start a flow chart with India’s Union Territories. Branch out to Delhi (legislature, Chief Minister and Lieutenant Governor), Andaman and Nicobar (Lieutenant Governor) and Lakshadweep (Administrator). Add a thought bubble asking why the systems differ. […]"
+          },
+          {
+            "text": "Economics — Make three travel cards. Delhi’s heritage sites bring business but also crowding and pollution. Diving in the Andamans creates jobs but can harm marine life. In Lakshadweep, compare local tourism income with damage to coral. […]"
+          },
+          {
+            "text": "Use one colour per section. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Please add some more content to this social science assignment."
+          }
+        ],
+        "received": [
+          {
+            "text": "Add an introduction on diversity. […] For history, mention the empires that shaped Delhi and monuments such as Qutub Minar. […]"
+          },
+          {
+            "text": "For geography, discuss air pollution, crowding and heat waves in Delhi. […] For political science, explain why some Union Territories have different arrangements. […]"
+          },
+          {
+            "text": "Mention tourism, transport and trade in Delhi. […] Include a point about balancing development with protecting nature and culture. […]"
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Some historical facts on the islands?"
+          }
+        ],
+        "received": [
+          {
+            "text": "Andaman and Nicobar — Indigenous communities have lived there for centuries. The British used the islands as a penal settlement and built the Cellular Jail in Port Blair between 1896 and 1906. Also called Kala Pani, it held many freedom fighters in harsh conditions. […]"
+          },
+          {
+            "text": "Lakshadweep — Fishing, coconut cultivation and trade with the Malabar Coast shaped life here. The islands became part of India after independence and a Union Territory in 1956. […]"
+          },
+          {
+            "text": "You could close by connecting island history with sea trade, indigenous communities and the freedom struggle."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C22",
+    "title": "Square roots",
+    "subject": "Maths",
+    "grade": 8,
+    "date": "27 May",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Class 8 square roots test /doc"
+          }
+        ],
+        "received": [
+          {
+            "text": "I can do that, though your classroom profile only has Grade 9."
+          },
+          {
+            "text": "For a Class 8 square roots test PDF, how many marks, should I include a key and should it be easy, medium or mixed?"
+          },
+          {
+            "event": "Form offered",
+            "text": "Make a Class 8 square roots test PDF."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "30 marks test"
+          }
+        ],
+        "received": [
+          {
+            "text": "One more thing. Include an answer key, yes or no?"
+          },
+          {
+            "text": "Once you confirm I’ll prepare the 30-mark Class 8 square roots test as a PDF."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Test · Medium\nMake a Class 8 Maths test on square roots. Include total marks, difficulty and whether an answer key is needed."
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Square roots · 30 marks"
+          },
+          {
+            "archived": true,
+            "title": "Square roots · Answer key"
+          },
+          {
+            "text": "Your 30-mark medium Class 8 test on square roots is ready, with a separate answer key PDF."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C23",
+    "title": "Word format",
+    "subject": "Science",
+    "grade": 9,
+    "date": "27 May",
+    "turns": [
+      {
+        "sent": [
+          {
+            "text": "Convert it to Word format"
+          }
+        ],
+        "received": [
+          {
+            "text": "Sure, I can convert this into a Word document."
+          },
+          {
+            "text": "Open the form below and I’ll prepare Word-ready notes for Class 9 Chapter 8, Journey Inside the Atom."
+          },
+          {
+            "event": "Form offered",
+            "text": "Generate the document in Word format."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Notes\nConvert the detailed Grade 9 Science notes on Journey Inside the Atom into Word. Include a lesson plan for each period, notes, answers to Pause and Ponder and Revise Reflect Refine, and chapter diagrams and flow charts.\nDetails · I have the PDF already just convert it to a Word document."
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Journey Inside the Atom · Notes"
+          },
+          {
+            "text": "Copy this into Word and save it as a .docx."
+          },
+          {
+            "text": "I can make it editable in Word, but I can’t attach a native .docx directly here. […]"
+          },
+          {
+            "text": "I’ve included headings, tables, flow charts, notes and answers."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "It’s not working"
+          }
+        ],
+        "received": [
+          {
+            "text": "Sorry, you’re right. Copying and pasting isn’t the same as converting to Word."
+          },
+          {
+            "text": "I can’t attach a .docx in this chat. The next step is to use the document generator form to create a downloadable Word file."
+          },
+          {
+            "text": "Submit the form with a request to convert the Grade 9 Chapter 8 PDF or text into an editable Word document with the lesson plan, notes, exercises, answers and flow charts."
+          },
+          {
+            "event": "Form offered",
+            "text": "Generate the downloadable Word document."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "event": "Submitted form",
+            "text": "Notes\nConvert the uploaded PDF or text for Grade 9 Science, Journey Inside the Atom, to an editable Word document. Include the period-wise plan, detailed notes, answers for Pause and Ponder and Revise Reflect Refine, diagrams and flow charts."
+          }
+        ],
+        "received": [
+          {
+            "text": "Got it. I’m working on this and will send it here when it’s ready."
+          },
+          {
+            "archived": true,
+            "title": "Journey Inside the Atom · Notes, plan and answers"
+          },
+          {
+            "text": "Use this as the editable master copy of the notes, plan and answers."
+          },
+          {
+            "text": "I can format documents here, but this system renders them as PDFs. I’ll give you a clean master copy below to open or copy into Word."
+          }
+        ]
+      },
+      {
+        "sent": [
+          {
+            "text": "Tell me the steps for converting to Word"
+          }
+        ],
+        "received": [
+          {
+            "text": "Here are the easiest ways."
+          },
+          {
+            "text": "1. Select the full text from the chat and copy it into Word. […]"
+          },
+          {
+            "text": "2. If you already have a PDF, open Microsoft Word. […]"
+          },
+          {
+            "text": "3. Upload the PDF to Google Drive and right-click the file. […]"
+          },
+          {
+            "text": "I recommend the first option for the notes I prepared and the second or third for a PDF. […]"
+          }
+        ]
+      }
+    ]
+  }
+]

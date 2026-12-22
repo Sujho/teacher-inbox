@@ -1,0 +1,78 @@
+* {box-sizing:border-box}
+:root {font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1c3333;--green:#106a5d;--muted:#647878;--line:#dfe6e3}
+body {margin:0;display:grid;grid-template-columns:310px 1fr;height:100vh;height:100dvh;overflow:hidden;background:white}
+[hidden]{display:none!important}
+button,input,select,textarea {font:inherit;color:inherit}
+button {cursor:pointer;background:none;border:none;border-radius:10px;padding:9px 14px;font-weight:550}
+button:hover,nav button:hover {background:#edf4f1}
+button:disabled {opacity:.6;cursor:default}
+.primary {background:var(--green);color:white}
+.primary:hover {background:#084f45}
+aside,main {min-width:0;min-height:0;display:flex;flex-direction:column}
+aside {border-right:1px solid var(--line);z-index:1}
+header {display:flex;align-items:center;gap:12px;padding:0 24px;min-height:77px;border-bottom:1px solid var(--line)}
+aside header {justify-content:space-between;padding:0 20px}
+.brand {display:flex;align-items:center;gap:9px;font-size:24px;letter-spacing:-1px;font-weight:720}
+.muted,small,footer {color:var(--muted);font-size:13px}
+#new {margin:18px 18px 6px;display:flex;justify-content:center;align-items:center;gap:6px}
+#new span {font-size:19px;line-height:1}
+nav {padding:0 10px 22px;overflow:auto}
+h3,.stamp {font-size:11px;color:#637979;text-transform:uppercase;letter-spacing:.1em;font-weight:650}
+h3 {margin:20px 10px 8px}
+nav button {display:flex;align-items:center;width:100%;text-align:left;padding:11px;gap:11px;font-size:14px}
+nav button[aria-current=true] {background:#e3f2ed;color:#095449}
+nav button div {overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+nav button small {display:block;font-size:12px;font-weight:400;margin-top:2px}
+.icon {display:grid;place-items:center;border-radius:50%;background:#f2e9da;color:#85511a;font-size:12px;font-weight:650;font-variant-numeric:tabular-nums;width:36px;height:36px;flex-shrink:0}
+nav button:nth-of-type(3n+2) .icon {background:#e1edf1;color:#225671}
+nav button:nth-of-type(3n) .icon {background:#eee7f6;color:#745289}
+main header>div {flex:1;min-width:0}
+h1,h2 {font-size:18px;margin:0;line-height:1.35;letter-spacing:-.45px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#badge {background:#f0f3f1;border-radius:20px;padding:5px 12px;font-size:12px;color:#466563}
+#back {display:none;font-size:28px}
+#messages {background:#f6f4ef;overflow:auto;flex:1;padding:24px max(5%,(100% - 760px)/2) 34px;display:flex;flex-direction:column;gap:8px}
+.bubble {width:fit-content;max-width:78%;padding:11px 15px;background:white;border-radius:4px 15px 15px;box-shadow:0 1px 2px #173c3520;overflow-wrap:anywhere;white-space:pre-wrap;flex-shrink:0}
+.mine {align-self:flex-end;background:#d4efe4;border-radius:15px 4px 15px 15px;margin-top:12px}
+.bubble+.mine {margin-top:9px}
+.stamp {font-size:10px;color:var(--green);display:block;margin-bottom:4px}
+.file {display:flex;align-items:center;gap:11px;color:#154e46;font-weight:600;font-size:14px;padding:4px 0;text-decoration:none}
+.file:before {content:"↗";font-size:18px;background:#e5f3ed;padding:3px 9px;border-radius:8px}
+span.file:before {content:"▤"}
+a.file:hover {text-decoration:underline}
+.bubble img {display:block;max-width:min(100%,350px);max-height:320px}
+.bubble button {display:block;border-top:1px solid var(--line);border-radius:0;width:100%;color:var(--green);margin-top:9px;padding:9px 6px 0}
+details, .reaction {font-size:12px;color:#536b68}
+summary {cursor:pointer}
+details {flex-shrink:0}
+pre {max-height:370px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;background:white;border-radius:10px}
+footer,#composer {padding:16px 18px;border-top:1px solid var(--line);text-align:center}
+footer a {display:inline-block;margin-top:4px;color:var(--green);text-underline-offset:3px}
+#composer small {display:block;margin-top:8px;font-size:12px}
+.compose {display:flex;align-items:center;border-radius:26px;border:1px solid #c4d5d0;gap:10px;margin:auto;max-width:780px;padding:6px}
+.compose textarea {resize:none;flex:1;border:none;outline:none;max-height:140px;min-width:0}
+.compose:focus-within {border-color:var(--green)}
+.compose button,#attach {border-radius:50%;padding:9px;display:grid;place-items:center}
+#attach {cursor:pointer;position:relative;color:var(--green)}
+#uploads {opacity:0;position:absolute;width:100%;height:100%;cursor:pointer}
+#attach:focus-within {outline:2px solid var(--green)}
+#files {font-size:12px}
+#status:not(:empty) {padding:12px 20px;color:#864b16;background:#fff6e1;text-align:center;font-size:14px}
+dialog {border:none;border-radius:18px;width:min(440px,94vw);padding:22px;background:white;color:inherit}
+dialog::backdrop {background:#122e2f65}
+dialog header {padding:0;justify-content:space-between;min-height:36px;border:none}
+#close {font-size:22px;padding:2px 9px}
+#fields label {display:block;margin-top:15px;font-size:13px;font-weight:550}
+#fields input,#fields select,#fields textarea {display:block;width:100%;background:white;resize:vertical;border:1px solid #bfcfca;border-radius:8px;padding:9px;margin-top:5px;font-size:15px;font-weight:400}
+dialog p {color:#9b4116;font-size:13px}
+dialog .primary {width:100%}
+@media(max-width:740px){
+ body {display:block}
+ aside,main {height:100%}
+ body.inbox main,body:not(.inbox) aside {display:none}
+ #back {display:block;padding:2px 7px}
+ header {padding:0 12px;gap:7px}
+ .bubble {max-width:92%;font-size:14px}
+ #messages {padding:14px 12px 24px}
+ #composer {padding:12px}
+ #badge {display:none}
+}

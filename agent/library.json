@@ -1,0 +1,73 @@
+{
+  "textbook": [
+    [
+      7,
+      "Mathematics",
+      "To add fractions, express both in equal-sized parts using a common denominator. One half and one quarter make three quarters."
+    ],
+    [
+      7,
+      "Mathematics",
+      "On a number line the numbers increase to the right. A negative balance can represent money owed."
+    ],
+    [
+      8,
+      "Science",
+      "Friction opposes relative motion between surfaces in contact. Without friction our shoes slip on the floor."
+    ],
+    [
+      6,
+      "English",
+      "A metaphor describes one thing as another to suggest a shared quality. A simile compares using like or as."
+    ],
+    [
+      10,
+      "Science",
+      "At room temperature a neutral solution has pH 7. Lower pH indicates greater acidity."
+    ],
+    [
+      11,
+      "Chemistry",
+      "One mole contains exactly 6.02214076 × 10²³ specified elementary entities."
+    ],
+    [
+      12,
+      "Accountancy",
+      "A cash flow statement groups flows into operating, investing and financing activities."
+    ]
+  ],
+  "questions": [
+    [
+      7,
+      "Mathematics",
+      "A jar was half full. Another quarter of its capacity was added. What fraction is now full?"
+    ],
+    [
+      8,
+      "Science",
+      "Why do worn shoe soles slip more easily? Relate your answer to friction."
+    ],
+    [
+      11,
+      "Chemistry",
+      "How many molecules are in half a mole of water?"
+    ]
+  ],
+  "artefacts": [
+    [
+      7,
+      "Mathematics",
+      "Area of a rectangle = length × breadth."
+    ],
+    [
+      10,
+      "Science",
+      "At 25 °C, pH + pOH = 14 for dilute aqueous solutions."
+    ],
+    [
+      11,
+      "Chemistry",
+      "Amount in moles = mass in grams / molar mass in grams per mole."
+    ]
+  ]
+}
